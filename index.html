@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marta - Junior Backend Developer Portfolio">
+    <title>Marta Klimecka-Ochędurska - Developer Portfolio</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <!-- Navigation  -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand"></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header (hero section) -->
+    <header>
+        <div class="container">
+            <h1>Marta Klimecka-Ochędurska</h1>
+            <p class="tagline">Junior Backend Developer</p>
+            <div class="header-links">
+                <a href="https://github.com/MKlimecka" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                    </svg>
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/marta-klimecka-ochędurska-8210013b7/" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                    </svg>
+                    LinkedIn
+                </a>
+                <a href="m.klimecka.ochedurska@gmail.com">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z" />
+                    </svg>
+                    Email
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Backend developer specialising in Java and Python. I build REST APIs
+                        with Spring Boot and Django — with JWT authentication, role-based access
+                        control, external API integrations, and PostgreSQL databases.
+                    </p>
+                    <p>
+                        I completed postgraduate studies in Programming and Databases at UMCS Lublin
+                        in 2024. Since then I have built and deployed multiple projects, written
+                        unit and integration tests.
+                    </p>
+                    <p>
+                        Looking for a first commercial backend role. Available remotely.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Projects Built</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Vocab Tracker -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Vocab Tracker</h3>
+                        <span class="project-status">Active</span>
+                    </div>
+                    <p class="project-description">
+                        A vocabulary learning application with automatic translation and a
+                        priority-based repetition system. Users add words in English and receive
+                        automatic Polish translations via an external API. Words progress through
+                        four learning stages based on daily review results.
+                    </p>
+                    <ul class="project-features">
+                        <li>JWT authentication with BCrypt password hashing</li>
+                        <li>Integration with MyMemory Translation API</li>
+                        <li>Priority-based daily review algorithm (NEW → REPEAT → KNOWN → MASTERED)</li>
+                        <li>Full CRUD with per-user data isolation</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tag">Spring Boot 3.2</span>
+                        <span class="tag">Java 21</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Spring Security</span>
+                        <span class="tag">JWT</span>
+                        <span class="tag">Hibernate/JPA</span>
+                        <span class="tag">Maven</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MKlimecka/Vocab-Tracker" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            View Code
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Appointment Manager -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Appointment Manager API</h3>
+                        <span class="project-status">Active</span>
+                    </div>
+                    <p class="project-description">
+                        A backend REST API for appointment booking systems, designed
+                        for service providers such as salons, clinics, and consultants. Features
+                        dynamic time slot generation, real-time conflict detection, and a
+                        full role-based permission system.
+                    </p>
+                    <ul class="project-features">
+                        <li>Role-based permissions — Client, Provider, Admin</li>
+                        <li>Dynamic time slot generation based on working hours and service duration</li>
+                        <li>Conflict detection to prevent overlapping appointments</li>
+                        <li>Status workflow: PENDING → CONFIRMED → COMPLETED / CANCELLED</li>
+                        <li>Swagger / ReDoc API documentation</li>
+                        <li>Database seeding with Faker for testing</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tag">Django 6.0</span>
+                        <span class="tag">Python 3.12</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Django REST Framework</span>
+                        <span class="tag">JWT</span>
+                        <span class="tag">Djoser</span>
+                        <span class="tag">Swagger</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MKlimecka/Appointment-manager" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            View Code
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Spring Boot Store API -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Spring Boot Store API</h3>
+                        <span class="project-status">Active</span>
+                    </div>
+                    <p class="project-description">
+                        A backend REST API for an e-commerce store, built as part of a Spring Boot
+                        course and significantly extended with custom features. Covers the full
+                        backend stack: authentication, cart and order management, database migrations,
+                        and testing.
+                    </p>
+                    <ul class="project-features">
+                        <li>JWT authentication with Spring Security</li>
+                        <li>BCrypt password hashing applied via Flyway migration</li>
+                        <li>Separate dev and production configuration profiles</li>
+                        <li>Logout implementation in AuthController</li>
+                        <li>Additional unit and integration tests — CartService, UserService, OrderService</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">Spring Security</span>
+                        <span class="tag">JWT</span>
+                        <span class="tag">Hibernate/JPA</span>
+                        <span class="tag">Flyway</span>
+                        <span class="tag">JUnit 5</span>
+                        <span class="tag">Mockito</span>
+                        <span class="tag">Maven</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MKlimecka/Spring-Boot-Store-API" target="_blank"
+                            class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            View Code
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Django E-commerce -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Django E-commerce</h3>
+                        <span class="project-status">Active</span>
+                    </div>
+                    <p class="project-description">
+                        A full-stack e-commerce application built with Django REST Framework,
+                        extended with a custom JavaScript frontend and additional backend features.
+                        Includes asynchronous task processing with Celery and Redis, caching,
+                        and performance testing.
+                    </p>
+                    <ul class="project-features">
+                        <li>Custom endpoints for favorites and user cart</li>
+                        <li>Django signals auto-creating Customer, Cart and Favorites on registration</li>
+                        <li>Frontend built with Bootstrap 5 and JavaScript (fetch API, localStorage)</li>
+                        <li>Asynchronous tasks with Celery and Redis</li>
+                        <li>Performance testing with Locust</li>
+                        <li>Redis caching for API responses</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tag">Django</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Django REST Framework</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Celery</span>
+                        <span class="tag">Redis</span>
+                        <span class="tag">Bootstrap 5</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Locust</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MKlimecka/django-ecommerce" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            View Code
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Caesar Cipher Flask -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3>Caesar Cipher</h3>
+                        <span class="project-status">Live</span>
+                    </div>
+                    <p class="project-description">
+                        A small web application for encrypting and decrypting text using the
+                        Caesar cipher. Built with Flask and deployed to Render. Supports both
+                        standard and Polish alphabet character sets.
+                    </p>
+                    <ul class="project-features">
+                        <li>Encrypt and decrypt text with configurable shift value</li>
+                        <li>Optional Polish alphabet support</li>
+                        <li>Unit tests with pytest and BeautifulSoup4</li>
+                        <li>Deployed and publicly accessible on Render</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tag">Python</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">pytest</span>
+                        <span class="tag">Render</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/MKlimecka/Caesar--Flask" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            View Code
+                        </a>
+                        <a href="#" target="_blank" class="project-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zm-2 16H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h7a2 2 0 002-2v-2h-2v2z" />
+                            </svg>
+                            Live Demo
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">Spring Boot</span>
+                        <span class="skill-item">Spring Security</span>
+                        <span class="skill-item">Spring Data JPA</span>
+                        <span class="skill-item">Hibernate</span>
+                        <span class="skill-item">Django</span>
+                        <span class="skill-item">Django REST Framework</span>
+                        <span class="skill-item">Flask</span>
+                        <span class="skill-item">REST API</span>
+                        <span class="skill-item">Maven</span>
+                        <span class="skill-item">Pipenv</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Databases</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">SQLite</span>
+                        <span class="skill-item">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Auth & Security</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">JWT</span>
+                        <span class="skill-item">BCrypt</span>
+                        <span class="skill-item">Spring Security</span>
+                        <span class="skill-item">Djoser</span>
+                        <span class="skill-item">SimpleJWT</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools & DevOps</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Git & GitHub</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">Render</span>
+                        <span class="skill-item">Postman</span>
+                        <span class="skill-item">Swagger</span>
+                        <span class="skill-item">Flyway</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Testing</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">JUnit 5</span>
+                        <span class="skill-item">Mockito</span>
+                        <span class="skill-item">pytest</span>
+                        <span class="skill-item">Locust</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">HTML/CSS</span>
+                        <span class="skill-item">Bootstrap 5</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">fetch API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p class="contact-text">
+                    Open to backend roles and interesting projects.
+                </p>
+                <div class="contact-links">
+                    <a href="/cdn-cgi/l/email-protection#bac3d5cfc894dfd7dbd3d6fadfc2dbd7cad6df94d9d5d7"
+                        class="contact-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 12.713l-11.985-9.713h23.971l-11.986 9.713zm-5.425-1.822l-6.575-5.329v12.501l6.575-7.172zm10.85 0l6.575 7.172v-12.501l-6.575 5.329zm-1.557 1.261l-3.868 3.135-3.868-3.135-8.11 8.848h23.956l-8.11-8.848z" />
+                        </svg>
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value">m.klimecka.ochedurska@gmail.com</div>
+                        </div>
+                    </a>
+                    <a href="https://github.com/MKlimecka" target="_blank" class="contact-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                        </svg>
+                        <div>
+                            <div class="contact-label">GitHub</div>
+                            <div class="contact-value">github.com/MKlimecka</div>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/your-profile" target="_blank" class="contact-card">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                        <div>
+                            <div class="contact-label">LinkedIn</div>
+                            <div class="contact-value">www.linkedin.com/in/marta-klimecka-ochędurska-8210013b7 </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
