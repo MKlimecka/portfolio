@@ -66,6 +66,7 @@ body {
 .nav-links {
     display: flex;
     gap: 28px;
+    align-items: center;
 }
 
 .nav-links a {
@@ -80,23 +81,66 @@ body {
     color: var(--primary);
 }
 
+/* CV button in navbar */
+.nav-cv-btn {
+    background: var(--primary);
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600 !important;
+    transition: all 0.3s !important;
+    box-shadow: 0 2px 8px rgba(99, 102, 241, 0.35);
+}
+
+.nav-cv-btn:hover {
+    background: var(--primary-dark) !important;
+    color: white !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.45);
+}
+
 /* Header (hero section) */
 header {
     padding: 90px 0 70px;
-    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background: linear-gradient(135deg, #4338ca 0%, #6d28d9 50%);
     position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+    pointer-events: none;
 }
 
 h1 {
     font-size: 3rem;
     font-weight: 600;
     margin-bottom: 10px;
-    color: #1a202c;
+    color: #ffffff;
 }
 
 .tagline {
     font-size: 1.25rem;
-    color: #4a5568;
+    color: rgba(255, 255, 255, 0.85);
     margin-bottom: 35px;
 }
 
@@ -107,7 +151,7 @@ h1 {
 }
 
 .header-links a {
-    color: #2d3748;
+    color: white;
     text-decoration: none;
     font-weight: 500;
     transition: all 0.3s ease;
@@ -116,19 +160,20 @@ h1 {
     gap: 8px;
     padding: 10px 20px;
     border-radius: 8px;
-    background: rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
 .header-links a:hover {
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.28);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 /* Sections */
 .section {
-    padding: 100px 0;
+    padding: 60px 0;
 }
 
 .section-alt {
@@ -334,6 +379,46 @@ h1 {
     transform: translateY(-2px);
 }
 
+/* CV Section */
+.cv-section-inner {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cv-section-inner p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 36px;
+    line-height: 1.7;
+}
+
+.cv-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--primary);
+    color: white;
+    padding: 16px 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+.cv-download-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(99, 102, 241, 0.5);
+}
+
+.cv-download-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
 /* Contact Section */
 .contact-content {
     max-width: 800px;
@@ -423,7 +508,7 @@ h1 {
     }
 
     .section {
-        padding: 60px 0;
+        padding: 40px 0;
     }
 
     .section-title {
@@ -445,5 +530,10 @@ h1 {
 
     .contact-links {
         grid-template-columns: 1fr;
+    }
+
+    .nav-cv-btn {
+        padding: 6px 14px;
+        font-size: 0.88rem !important;
     }
 }
